@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://outwestpetgrooming.com/sitemap.xml
